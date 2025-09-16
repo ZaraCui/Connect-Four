@@ -55,6 +55,7 @@ This project demonstrates **object-oriented programming**, **inheritance**, **de
 ```
 .
 ├── Connect Four.py    # Main game implementation
+├── test_connect_four.py
 └── README.md          # Project documentation
 ```
 
